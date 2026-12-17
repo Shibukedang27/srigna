@@ -1,0 +1,2 @@
+# Only needed to read the Simple English Wikipedia snapshot on a fresh build.
+pyarrow==26.0.1

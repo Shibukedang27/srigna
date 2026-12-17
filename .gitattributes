@@ -1,0 +1,3 @@
+* text=auto eol=lf
+*.woff2 binary
+public/data/*.json -text

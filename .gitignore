@@ -1,0 +1,9 @@
+.DS_Store
+.cache/
+.venv/
+.vercel/
+*.py[cod]
+__pycache__/
+.env*
+*.tmp
+*.lock
