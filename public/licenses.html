@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Licenses · Srigna School</title>
+  <meta name="description" content="Explore the open tasks and articles that Srigna learns from, one JSON shard at a time.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/fraunces.woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script>try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}</script>
+  <script src="assets/site.js" defer></script>
+</head>
+<body data-page="licenses">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" width="42" height="39" alt="">Srigna School</a>
+      <nav aria-label="Main">
+        <a href="index.html">Overview</a>
+        <a href="browse.html">Browse</a>
+        <a href="licenses.html" aria-current="page">Licenses</a>
+      </nav>
+      <button class="theme" aria-label="Switch to dark mode"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#moon"></use></svg><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#sun"></use></svg></button>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <noscript>Enable JavaScript to browse lessons, or open the <a href="data/index.json">JSON index</a>.</noscript>
+    <div id="error" hidden role="alert"></div>
+    <div class="page-title">
+      <div class="kicker">Attribution</div>
+      <h1>Sources &amp; licenses</h1>
+      <p>Each collection has its own terms. Keep the credits and license links with any lessons you reuse.</p>
+    </div>
+    <div class="licenses">
+      <article id="dolly">
+        <div class="credit-top"><h2>Databricks Dolly 15k</h2><a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#upRight"></use></svg></a></div>
+        <p>Databricks employees wrote the instructions and answers. We cleaned the text, placed any context before the instruction and used each category as a topic. Some passages come from Wikipedia.</p>
+        <div class="links"><a href="https://huggingface.co/datasets/databricks/databricks-dolly-15k">Databricks dataset <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#upRight"></use></svg></a></div>
+      </article>
+      <article id="oasst1">
+        <div class="credit-top"><h2>OpenAssistant</h2><a href="notices/oasst-apache-2.0.txt">Apache 2.0 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#upRight"></use></svg></a></div>
+        <p>OpenAssistant contributors provided the conversations in OASST1. We selected reviewed English prompts and their top-ranked English replies, excluded records marked synthetic and removed formatting.</p>
+        <div class="links"><a href="https://huggingface.co/datasets/OpenAssistant/oasst1">OpenAssistant dataset <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#upRight"></use></svg></a></div>
+      </article>
+      <article id="simplewiki">
+        <div class="credit-top"><h2>Simple English Wikipedia</h2><a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#upRight"></use></svg></a></div>
+        <p>Wikipedia contributors wrote these articles. We used the March 2022 snapshot, removed markup and shortened articles to 4,000 characters or fewer. Each article links to its original page, where “View history” lists its authors. The snapshot is marked CC BY-SA 3.0. The adapted articles are shared under version 4.0.</p>
+        <div class="links"><a href="https://simple.wikipedia.org/">Simple English Wikipedia <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#upRight"></use></svg></a><a href="https://huggingface.co/datasets/legacy-datasets/wikipedia/tree/main/data/20220301.simple">Source snapshot <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#upRight"></use></svg></a></div>
+      </article>
+      <article id="emails">
+        <div class="credit-top"><h2>Email examples</h2><a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#upRight"></use></svg></a></div>
+        <p>The three starter examples come from Databricks Dolly 15k. They appear only in the email shard. We cleaned the formatting and assigned the email topic.</p>
+        <div class="links"><a href="https://huggingface.co/datasets/databricks/databricks-dolly-15k">Original dataset <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#upRight"></use></svg></a><a href="browse.html?shard=emails-001.json">Read examples <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#upRight"></use></svg></a></div>
+      </article>
+    </div>
+    <div class="font-note">This site uses <a href="notices/dm-sans-OFL.txt">DM Sans <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#upRight"></use></svg></a> and <a href="notices/fraunces-OFL.txt">Fraunces <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#upRight"></use></svg></a> under the SIL Open Font License.</div>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="index.html"><img src="assets/mark.svg" width="42" height="39" alt="">Srigna School</a>
+    <div><a href="licenses.html">Data licenses</a><a href="data/index.json">index.json <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#upRight"></use></svg></a></div>
+  </footer>
+</body>
+</html>

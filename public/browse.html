@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browse · Srigna School</title>
+  <meta name="description" content="Explore the open tasks and articles that Srigna learns from, one JSON shard at a time.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/fraunces.woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script>try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}</script>
+  <script src="assets/site.js" defer></script>
+</head>
+<body data-page="browse">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" width="42" height="39" alt="">Srigna School</a>
+      <nav aria-label="Main">
+        <a href="index.html">Overview</a>
+        <a href="browse.html" aria-current="page">Browse</a>
+        <a href="licenses.html">Licenses</a>
+      </nav>
+      <button class="theme" aria-label="Switch to dark mode"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#moon"></use></svg><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#sun"></use></svg></button>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <noscript>Enable JavaScript to browse lessons, or open the <a href="data/index.json">JSON index</a>.</noscript>
+    <div id="error" hidden role="alert"></div>
+    <div class="page-title">
+      <div class="kicker">Lesson library</div>
+      <h1>Browse lessons</h1>
+      <p>Choose a shard to search its tasks and articles.</p>
+    </div>
+    <section class="browse-tools">
+      <div class="choose">
+        <div class="choose-inner">
+          <button class="square" id="prev" aria-label="Previous shard"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#prev"></use></svg></button>
+          <label class="select shard"><select id="shard" aria-label="Choose shard"></select><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chevron"></use></svg></label>
+          <button class="square" id="next" aria-label="Next shard"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#next"></use></svg></button>
+        </div>
+        <a class="download" id="download" download><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#down"></use></svg> Download shard</a>
+      </div>
+      <div class="controls"><label class="search"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#search"></use></svg><input type="search" id="search" placeholder="Search this shard…" aria-label="Search this shard" autocomplete="off"></label><label class="select type"><select id="type" aria-label="types"><option value="">All types</option></select><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chevron"></use></svg></label><label class="select topic"><select id="topic" aria-label="topics"><option value="">All topics</option></select><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chevron"></use></svg></label></div>
+    </section>
+    <section aria-labelledby="heading">
+      <div class="section-top lesson-top">
+        <h2 id="heading" tabindex="-1" aria-live="polite">Loading lessons…</h2>
+        <button id="reset" hidden>Clear filters</button>
+      </div>
+      <div id="lessons"></div>
+      <div class="empty" id="empty" hidden>No lessons match these filters. <button type="button">Clear filters</button></div>
+      <div class="pagination"><span id="range" aria-live="polite"></span><div id="pages" role="group" aria-label="Page navigation"></div></div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="index.html"><img src="assets/mark.svg" width="42" height="39" alt="">Srigna School</a>
+    <div><a href="licenses.html">Data licenses</a><a href="data/index.json">index.json <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#upRight"></use></svg></a></div>
+  </footer>
+</body>
+</html>

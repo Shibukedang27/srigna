@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Srigna School · Open Lesson Library</title>
+  <meta name="description" content="Explore the open tasks and articles that Srigna learns from, one JSON shard at a time.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/fraunces.woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script>try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}</script>
+  <script src="assets/site.js" defer></script>
+</head>
+<body data-page="index">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" width="42" height="39" alt="">Srigna School</a>
+      <nav aria-label="Main">
+        <a href="index.html" aria-current="page">Overview</a>
+        <a href="browse.html">Browse</a>
+        <a href="licenses.html">Licenses</a>
+      </nav>
+      <button class="theme" aria-label="Switch to dark mode"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#moon"></use></svg><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#sun"></use></svg></button>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <noscript>Enable JavaScript to browse lessons, or open the <a href="data/index.json">JSON index</a>.</noscript>
+    <div id="error" hidden role="alert"></div>
+    <section class="hero">
+      <div class="intro">
+        <div class="kicker">Open lesson library</div>
+        <h1>Srigna <span>School<svg viewBox="0 0 240 18" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M2 12Q95-6 199 5 241 9 237 13q-3 2-29-1Q112 5 7 17q-9 1-5-5Z"/></svg></span></h1>
+        <p>A collection of open lessons for Srigna, a small AI model that learns from tasks and articles.</p>
+        <div class="actions">
+          <a class="btn primary" href="browse.html">Browse lessons <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#right"></use></svg></a>
+          <a class="btn" href="data/index.json" download><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#down"></use></svg> Download index</a>
+        </div>
+      </div>
+      <img class="art" src="assets/library.svg" width="555" height="343" alt="">
+    </section>
+    <dl class="stats">
+      <div><dt><span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#book"></use></svg></span>Total lessons</dt><dd id="total">—</dd></div>
+      <div><dt><span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#layers"></use></svg></span>Data shards</dt><dd id="shards">—</dd></div>
+      <div><dt><span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#database"></use></svg></span>Sources</dt><dd id="sources">—</dd></div>
+      <div><dt><span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#date"></use></svg></span>Last updated</dt><dd id="updated">—</dd></div>
+    </dl>
+    <section class="listing" aria-labelledby="heading">
+      <div class="section-top">
+        <h2 id="heading" tabindex="-1">Data shards</h2>
+        <div class="controls"><label class="search"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#search"></use></svg><input type="search" id="search" placeholder="Search shards…" aria-label="Search shards" autocomplete="off"></label><label class="select source"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#filter"></use></svg><select id="source" aria-label="sources"><option value="">All sources</option></select><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chevron"></use></svg></label></div>
+      </div>
+      <div class="table-box">
+        <table aria-label="Data shards">
+          <thead><tr><th>Shard file</th><th>Source</th><th>Lessons</th><th>Added</th><th>Actions</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <div class="empty" id="empty" hidden>No matching shards. <button type="button">Clear filters</button></div>
+        <div class="pagination"><span id="range" aria-live="polite"></span><div id="pages" role="group" aria-label="Page navigation"></div></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="index.html"><img src="assets/mark.svg" width="42" height="39" alt="">Srigna School</a>
+    <div><a href="licenses.html">Data licenses</a><a href="data/index.json">index.json <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#upRight"></use></svg></a></div>
+  </footer>
+</body>
+</html>
