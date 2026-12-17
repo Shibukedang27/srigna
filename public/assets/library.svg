@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 555 343" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title>An open book, two hardcovers and a paper plane</title>
+<defs>
+ <pattern id="hatch" width="5" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M1 0v6" stroke="#183c32" opacity=".46" stroke-width="1"/></pattern>
+ <pattern id="dot" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1" cy="2" r=".8" fill="#ac6928" opacity=".26"/></pattern>
+ <filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".83" numOctaves="3" stitchTiles="stitch" result="noise"/><feColorMatrix type="saturate" values="0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+ <path id="spark" d="M0-14Q1-1 10 0 1 1 0 14-1 1-10 0-1-1 0-14Z"/>
+ <path id="leaf" d="M0 0Q-18-6-17-22T-5-50C-7-29 16-20 0 0Z"/>
+</defs>
+<circle cx="265" cy="169" r="140" fill="#ffda8b"/>
+<path d="M132 209A140 140 0 0 1 289 31Q159 26 132 209" fill="url(#dot)"/>
+<path d="M80 289q60-14 175-11t208 18q7 8-35 10l-207-1q-174-5-141-16Z" fill="#dedbc1" opacity=".64"/>
+<g stroke="#1d483a" stroke-width="2">
+ <!-- Flying paper plane -->
+ <path d="M54 150C9 78 123 44 129 84c6 41-85-12-2-48 64-28 127-9 193 6 46 10 78 14 104-1" stroke-width="1.8" stroke-dasharray="5 7"/>
+ <g transform="translate(424 42) rotate(-12)" fill="#fff9e7">
+  <path d="M-8-10 91-16 46 39 26 9Z"/>
+  <path d="M26 9 15 29 16 3 91-16Z" fill="#e3b360"/>
+  <path d="M15 29 36 24 26 9Z" fill="#36735a"/>
+  <path d="M36 10 72-5" stroke-width="1.2"/>
+ </g>
+ <g stroke="none" fill="#1c5344"><use href="#spark" x="54" y="184"/><use href="#spark" x="174" y="70"/><use href="#spark" x="398" y="98"/><use href="#spark" transform="translate(507 211) scale(.78)"/></g>
+ <g stroke="#e77937" stroke-width="3.1"><path d="M221 69v-17m-10 20-9-13m29 16 8-12M476 263l14-13m-10 21 20-5M47 244l-14-6m12 17-17 2"/></g>
+ <!-- Leafy stems -->
+ <g fill="#438466">
+  <path d="M142 278Q101 209 100 134M121 238Q87 205 67 202M107 194Q128 157 151 148M439 281Q454 212 464 125M449 213Q471 189 500 181M451 195Q440 167 419 150" fill="none" stroke-width="2.7"/>
+  <use href="#leaf" transform="translate(102 166) rotate(-14) scale(1.14 1.25)"/>
+  <use href="#leaf" transform="translate(108 200) rotate(-46) scale(1.04 1.26)" fill="#215e49"/>
+  <use href="#leaf" transform="translate(117 179) rotate(49) scale(.89 1)" fill="#9fb66a"/>
+  <use href="#leaf" transform="translate(103 221) rotate(-61) scale(.85 1.13)" fill="#729c61"/>
+  <use href="#leaf" transform="translate(121 252) rotate(-75) scale(1.16 1.25)" fill="#285f48"/>
+  <use href="#leaf" transform="translate(459 164) rotate(25) scale(1.22 1.38)" fill="#2c7359"/>
+  <use href="#leaf" transform="translate(450 194) rotate(-20) scale(1.12 1.23)" fill="#9ab16b"/>
+  <use href="#leaf" transform="translate(459 203) rotate(63) scale(1.22 1.37)" fill="#438466"/>
+  <use href="#leaf" transform="translate(444 249) rotate(52) scale(1.18 1.31)" fill="#215b47"/>
+  <path d="M101 161 91 129m13 66-21-25m16 48-29-12m47 44-36-12m40-65 15-12m324 0 14-35m-27 60-14-29m29 43 35-16m-49 60 27-24" fill="none" stroke="#e8df9e" stroke-width="1.5"/>
+ </g>
+ <g stroke="#233f32" stroke-width="2.5">
+ <!-- Lower green book -->
+ <path fill="#29634e" d="m126 247 68-34 251 12 3 45q-33 17-74 33l-247-13q-24-2-21-26 1-17 20-17Z"/>
+ <path fill="#fff1cc" d="m367 263 77-34q-7 20-1 37l-72 31Z"/>
+ <path d="m386 261 46-20m-51 30 26-11m2 6 31-14m-48 29 36-15" stroke="#a18d62" stroke-width="1.4"/>
+ <path fill="#245e49" d="M118 244q-15 4-14 25 1 20 18 22l252 13q-14-23 1-47Z"/>
+ <path d="M114 280q6 9 17 8l237 12m-253-44q1-9 19-8l230 12" stroke="#48876a" stroke-width="2"/>
+ <path fill="url(#hatch)" stroke="none" d="m115 282 252 11 7 10-249-13Z"/>
+ <path d="M141 249q-12 19-2 39m9-38q-10 17-2 39m188-30q-11 18-2 39m9-39q-10 16-2 39" stroke="#f5c773" stroke-width="3.3"/>
+ <path d="m182 267 32 2m38 2 37 2" stroke="#edc472" stroke-width="2"/>
+ <use href="#spark" transform="translate(234 270) rotate(5) scale(.87)" fill="#ffcf71" stroke="none"/>
+ <!-- Orange book with spine on right -->
+ <path d="m112 207 82-31 228 13q23 0 19 25-2 14-13 18l-75 33-241-15q-8-1-4-7Z" fill="#e97537"/>
+ <path d="M119 209q6 17-2 34l228 15q-6-22 5-35Z" fill="#fff1cc"/>
+ <path d="M120 213q3 6 3 11l219 13 6-14Z" fill="#e3c595" stroke="none"/>
+ <path d="m124 230 73 5m-77 2 173 12m-47-14 94 6m-120-1 55 4m21 6 42 3" stroke="#ae9668" stroke-width="1.3"/>
+ <path fill="#ed8146" d="M109 204q-5 4 1 8l239 15q-13 15-2 37 10 4 20-2l64-30q15-8 10-28-4-16-16-15l-81-3Z"/>
+ <path d="m348 227 75-34M358 223q-16 14-5 37m66-62q13 12 5 33" stroke-width="1.6"/>
+ <path d="M373 220q-12 13-3 32m35-48q-11 11-3 33" stroke="#ffd198" stroke-width="3.4"/>
+ <path d="m197 237 27 2-3 35-14-10-13 8Z" fill="#dc5c30" stroke-width="1.8"/>
+ <!-- Open book -->
+ <path fill="#25664e" d="M97 141q77-10 146 19l124-30 64 45 3 14q-70 0-133 34-13 12-32 2-64-37-160-32Z"/>
+ <path fill="#f9e4b7" d="M108 140q79-4 138 26 44-36 132-36l49 51q-75 3-137 39l-16-2q-70-36-160-31Z"/>
+ <path fill="#fff1ce" d="M112 130q91 1 134 35 44-30 127-43l47 50q-99 10-133 46-65-39-171-39Z"/>
+ <path d="M118 175q92-1 153 36m-124-27q58 0 100 18m64-2q42-25 101-28m-74 21q55-16 82-17" stroke="#a08d68" stroke-width="1.35"/>
+ <path fill="#fff8e3" d="M112 112q71-4 137 39 28-33 126-46l40 54q-80 3-129 56-67-56-162-50Z"/>
+ <path fill="#fff9e7" d="M118 100q81-4 133 49 36-49 107-60l50 58q-68 1-122 68-51-60-154-66Z"/>
+ <path d="M238 139q23 33 48 76-9-35-21-82l-14 16Z" fill="#ead4a6" stroke="none"/>
+ <path d="m251 149 35 66M127 155q54-1 109 26m70 12q42-37 102-40" stroke-width="1.8"/>
+ <g stroke="#8b8569" stroke-width="1.9">
+  <path d="M147 115q39 3 77 26m-72-17q46 6 82 31m-80-21q30 5 51 16m5 2 33 22m39-29q27-26 68-37m-63 45q28-27 72-37m-66 44q27-25 73-36m-67 44q13-13 36-24"/>
+ </g>
+ <path d="M333 165q12-7 20-10l23 26-13-2-4 12Z" fill="#ee7842" stroke-width="1.8"/>
+ </g>
+ <path d="M66 294h-27m65 0H81m336 6h61m-9-7h33M152 308l65 3m-46 2h-10m236-7h31" stroke-width="1.8"/>
+</g>
+<path d="M113 110 Q150 22 264 30Q391 26 422 147L444 249 369 304 112 291Z" filter="url(#paper)" opacity=".102" fill="#947045" style="mix-blend-mode:multiply"/>
+</svg>

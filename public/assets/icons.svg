@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="upRight" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9 4 6 4 2 5v14q6-2 10 1 4-3 10-1V5c-4-1-7-1-10 1Zm0 0v14"/></symbol>
+  <symbol id="layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7Z M2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+  <symbol id="database" viewBox="0 0 24 24"><path d="M3.5 6a8.5 3.5 0 1 0 17 0 8.5 3.5 0 1 0-17 0v12a8.5 3.5 0 0 0 17 0V6m-17 6a8.5 3.5 0 0 0 17 0"/></symbol>
+  <symbol id="date" viewBox="0 0 24 24"><path d="M6 5h12q3 0 3 3v10q0 3-3 3H6q-3 0-3-3V8q0-3 3-3ZM7.5 3v4m9-4v4M3 10h18m-13 4h.3m3.7 0h.3m3.7 0h.3M8 17h.3m3.7 0h.3"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0Zm-2 5.6 5 5"/></symbol>
+  <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="prev" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+  <symbol id="file" viewBox="0 0 24 24"><path d="M14 2H6q-2 0-2 2v16q0 2 2 2h12q2 0 2-2V8l-6-6Zm0 0v6h6M10 11q-1.5 0-1.5 1.5V13q0 1.5-1.5 1.5 1.5 0 1.5 1.5v.5Q8.5 18 10 18m4 0q1.5 0 1.5-1.5V16q0-1.5 1.5-1.5-1.5 0-1.5-1.5v-.5Q15.5 11 14 11"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0ZM12 1v2.5M12 20.5V23M1 12h2.5M20.5 12H23M4 4l2 2M18 18l2 2M20 4l-2 2M6 18l-2 2"/></symbol>
+  <symbol id="braces" viewBox="0 0 24 24"><path d="M8 3H7q-2 0-2 2v4q0 3-3 3 3 0 3 3v4q0 2 2 2h1M16 3h1q2 0 2 2v4q0 3 3 3-3 0-3 3v4q0 2-2 2h-1"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><path d="M10 8h9q2 0 2 2v9q0 2-2 2h-9q-2 0-2-2v-9q0-2 2-2Zm6-4q0-2-2-2H4Q2 2 2 4v10q0 2 2 2"/></symbol>
+  <symbol id="filter" viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4M11 7a2 2 0 1 1-4 0 2 2 0 1 1 4 0Zm6 10a2 2 0 1 1-4 0 2 2 0 1 1 4 0Z"/></symbol>
+</svg>
